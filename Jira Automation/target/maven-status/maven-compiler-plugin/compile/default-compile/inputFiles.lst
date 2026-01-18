@@ -1,0 +1,16 @@
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\JiraReaderAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\model\JavaSymbol.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\RepoSymbolIndexerAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\graph\StateGraph.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\graph\AgentState.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\ContextLoaderAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\StoryReaderAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\CodeGeneratorAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\cli\AgentRunner.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\graph\AgentNode.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\ValidationAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\SemanticSelectorAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\TestPlannerAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\llm\OpenAIClient.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\agents\RepoScannerAgent.java
+C:\Users\pranav mane\Desktop\Jira Automation\src\main\java\model\TestPlan.java

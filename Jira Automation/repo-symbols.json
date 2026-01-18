@@ -1,0 +1,56 @@
+[ {
+  "className" : "BaseTest",
+  "packageName" : "base",
+  "filePath" : "repo\\src\\test\\java\\base\\BaseTest.java",
+  "methods" : [ {
+    "name" : "setup",
+    "returnType" : "void",
+    "parameters" : [ ],
+    "visibility" : "package-private"
+  }, {
+    "name" : "teardown",
+    "returnType" : "void",
+    "parameters" : [ ],
+    "visibility" : "package-private"
+  } ]
+}, {
+  "className" : "DashboardPage",
+  "packageName" : "",
+  "filePath" : "repo\\src\\test\\java\\pages\\DashboardPage.java",
+  "methods" : [ ]
+}, {
+  "className" : "HomePage",
+  "packageName" : "pages",
+  "filePath" : "repo\\src\\test\\java\\pages\\HomePage.java",
+  "methods" : [ {
+    "name" : "open",
+    "returnType" : "void",
+    "parameters" : [ ],
+    "visibility" : "public"
+  }, {
+    "name" : "goToLoginPage",
+    "returnType" : "void",
+    "parameters" : [ ],
+    "visibility" : "public"
+  } ]
+}, {
+  "className" : "LoginPage",
+  "packageName" : "pages",
+  "filePath" : "repo\\src\\test\\java\\pages\\LoginPage.java",
+  "methods" : [ {
+    "name" : "login",
+    "returnType" : "void",
+    "parameters" : [ "String user", "String pass" ],
+    "visibility" : "public"
+  } ]
+}, {
+  "className" : "SecureAreaPage",
+  "packageName" : "pages",
+  "filePath" : "repo\\src\\test\\java\\pages\\SecureAreaPage.java",
+  "methods" : [ {
+    "name" : "isLoginSuccessful",
+    "returnType" : "boolean",
+    "parameters" : [ ],
+    "visibility" : "public"
+  } ]
+} ]
